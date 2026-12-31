@@ -99,9 +99,9 @@ I build high-performance, custom web solutions. As an indie developer I speciali
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepanshdubey/deepanshdubey/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deepanshdubey/deepanshdubey/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/deepanshdubey/deepanshdubey/output/github-snake.svg" alt="contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-snake/github-snake.svg" />
+    <img src="./profile-snake/github-snake.svg" alt="contribution snake"/>
   </picture>
 </p>
 
