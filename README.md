@@ -1,5 +1,5 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%20👋,%20I'm%20Deepansh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Freelance%20Next.js%20Developer%20%26%20AI%20Automation%20Engineer&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="./assets/header.svg" width="100%" alt="header"/>
 
 <p align="center">
   <a href="https://www.deepanshdubey.com">
@@ -110,4 +110,4 @@ I build high-performance, custom web solutions. As an indie developer I speciali
 Have a project in mind? **[Book a call or send a message](https://www.deepanshdubey.com/#contact)**, or email **[hi@deepanshdubey.com](mailto:hi@deepanshdubey.com)**.
 
 <!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
